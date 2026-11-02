@@ -30,11 +30,10 @@ Proyek ini adalah Website Profil & Katalog Dinamis untuk UMKM Bexa Studios. Webs
 ## 6. Tangkapan Layar (Screenshots)
 <!-- Ganti path gambar di bawah dengan path screenshot aslimu ketika antarmuka sudah selesai -->
 ### Halaman Profil (`index.php`)
-![Profil Bexa Studios](assets/screenshots/profil.png)
+![Profil Bexa Studios](screenshot/profil.png)
 
 ### Halaman Katalog (`katalog.php`)
-![Katalog Bexa Studios](assets/screenshots/katalog.png)
-
+![Katalog Bexa Studios](screenshot/katalog.png)
 ## 7. Sumber Referensi & Penggunaan AI
 - **Referensi:** PHP Manual (php.net) untuk panduan dokumentasi fungsi bawaan array.
 - **Penggunaan AI:** Menggunakan bantuan AI untuk brainstorming pemilihan tema, merancang kerangka awal struktur `data.php` dan `functions.php`, serta membuat draf kerangka `README.md` ini. Seluruh baris kode yang dihasilkan telah diuji, dimodifikasi, dan dipahami alur logikanya secara mandiri.
