@@ -1,0 +1,207 @@
+/* --- Variabel Warna & Tema Clean Light --- */
+:root {
+    --primary: #00b4eb; /* Warna Cyan disesuaikan persis dengan logo */
+    --primary-hover: #0099c9;
+    --bg-main: #ffffff; /* Background putih agar menyatu dengan logo */
+    --surface: #f4f7fb;
+    --text-main: #1e2022;
+    --text-muted: #525b62;
+    --border: #e1e4e8;
+}
+
+/* --- Reset & Syarat Wajib UTS --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    line-height: 1.6;
+}
+
+/* --- Header & Logo --- */
+header {
+    text-align: center;
+    padding: 50px 20px 40px;
+    background-color: var(--bg-main);
+    border-bottom: 1px solid var(--border);
+}
+
+.logo-utama {
+    max-width: 280px; /* Mengatur ukuran proporsional logo */
+    height: auto;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: var(--text-muted);
+    font-size: 1.05rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-weight: 500;
+}
+
+/* --- Navigasi --- */
+nav {
+    background-color: var(--surface);
+    padding: 18px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid var(--border);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 28px;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+}
+
+nav a:hover {
+    color: #ffffff;
+    background-color: var(--primary);
+    box-shadow: 0 4px 15px rgba(0, 180, 235, 0.3);
+}
+
+/* --- Layout Utama (Terpusat) --- */
+main {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+section {
+    margin-bottom: 60px;
+}
+
+section h2 {
+    font-size: 2rem;
+    margin-bottom: 25px;
+    color: var(--text-main);
+    display: inline-block;
+    border-bottom: 3px solid var(--primary);
+    padding-bottom: 10px;
+}
+
+/* --- Kartu Katalog (Grid) --- */
+.katalog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.kartu-paket {
+    background-color: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 25px;
+    transition: transform 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.03);
+}
+
+.kartu-paket:hover {
+    transform: translateY(-8px);
+    border-color: var(--primary);
+    box-shadow: 0 15px 30px rgba(0, 180, 235, 0.15);
+}
+
+.kategori-badge {
+    align-self: flex-start;
+    background-color: rgba(0, 180, 235, 0.1);
+    color: var(--primary);
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    letter-spacing: 0.5px;
+}
+
+.kartu-paket h3 {
+    color: var(--text-main);
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+.harga {
+    margin-top: auto;
+    padding-top: 20px;
+    color: var(--primary-hover);
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.harga span {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    font-weight: normal;
+}
+
+.ringkasan-panel {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    padding: 20px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.ringkasan-panel p {
+    color: var(--text-muted);
+}
+
+.ringkasan-panel strong {
+    color: var(--primary);
+    font-size: 1.2rem;
+    margin-left: 5px;
+}
+
+.kartu-paket.fully-booked {
+    opacity: 0.6;
+    filter: grayscale(100%);
+    pointer-events: none;
+}
+
+.badge-penuh {
+    margin-top: 15px;
+    background-color: #e74c3c;
+    color: white;
+    text-align: center;
+    padding: 8px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+/* --- Footer --- */
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: var(--surface);
+    color: var(--text-muted);
+    border-top: 1px solid var(--border);
+    margin-top: 80px;
+}
